@@ -1,6 +1,6 @@
 # RESTful Task Management API
 
-A REST API for managing tasks, built with FastAPI and PostgreSQL and containerized with Docker.
+A REST API for managing tasks, built with FastAPI and PostgreSQL and containerized with Docker
 
 ## Features
 
